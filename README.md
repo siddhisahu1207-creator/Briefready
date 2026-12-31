@@ -39,5 +39,3 @@ export GEMINI_API_KEY="your-key"
 python app.py
 ```
 =======
-# Briefready
->>>>>>> 09df66b1dcbaa9094b9deffaecf6f5f679a5e13b
