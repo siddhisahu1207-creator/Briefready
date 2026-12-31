@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # BriefReady 2.0
 
 Evidence-Based Project Scope & Risk Analysis System.
@@ -37,3 +38,6 @@ pip install -r requirements.txt
 export GEMINI_API_KEY="your-key"
 python app.py
 ```
+=======
+# Briefready
+>>>>>>> 09df66b1dcbaa9094b9deffaecf6f5f679a5e13b
