@@ -1,0 +1,6 @@
+{
+  "name": "BriefReady 2.0",
+  "description": "Evidence-Based Project Scope & Risk Analysis System. From vague client requests to verified project scopes with verbatim quote verification, Project Risk Radar, and Scope Change Detector.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
